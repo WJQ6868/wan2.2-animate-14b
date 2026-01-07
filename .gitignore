@@ -1,0 +1,41 @@
+__pycache__/
+.DS_Store
+.vscode*
+tmp_examples*
+new_checkpoint*
+batch_test*
+nohup*
+
+# Runtime artifacts
+*.pid
+run.pid
+logs/
+outputs/
+
+# Local virtualenvs
+.venv/
+venv/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Large model/checkpoint files (do not commit)
+Wan2.2-Animate-14B/
+**/checkpoints/
+**/checkpoint/
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.onnx_data
+*.h5
+*.msgpack
+
+# Data artifacts
+*.npy
+*.npz
